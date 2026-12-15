@@ -13,3 +13,35 @@ class DataIngestionConfig:
     test_data_path: str=os.path.join('artifacts', 'test.csv')
     raw_data_path: str=os.path.join('artifacts', 'data.csv')
 
+class DataIngestion:
+    def __init__(self):
+        self.ingestion_cong = DataIngestionConfig()
+
+    def initiate_data_ingestion(self):
+        logging.info("Entered the data ingestion method or components")
+        try:
+            df = pd.read_csv('notebook/data/stud.csv')
+            # df = pd.read_csv('notebookdata\stud.csv')
+            logging.info("Reading Dataset and Dataframe")
+
+            os.makedirs(os.path.dirname(self.ingestion_cong.train_data_path), exist_ok=True)
+
+            df.to_csv(self.ingestion_cong.raw_data_path, index=False, header=True)
+
+            logging.info("Train Test Split")
+
+            train_set, test_set = train_test_split(df, test_size=0.2, random_state=42)
+
+            train_set.to_csv(self.ingestion_cong.train_data_path, index=False, header=True)
+            test_set.to_csv(self.ingestion_cong.test_data_path, index=False, header=True)
+
+            logging.info("Data Ingestion Completed Successfully")
+
+            return(
+                self.ingestion_cong.train_data_path,
+                self.ingestion_cong.test_data_path
+            )
+
+        except Exception as e:
+            raise CustomException(e,sys)
+
