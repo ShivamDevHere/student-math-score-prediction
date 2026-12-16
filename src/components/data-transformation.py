@@ -65,6 +65,10 @@ class dataTransformation:
             test_df = pd.read_csv(test_path)
 
             logging.info("Read Train & Test Dataset")
+            logging.info("Getting Preprocessing Object")
+
+            preprocessing_obj = self.get_data_transformation()
+
             
 
         except Exception as e:
