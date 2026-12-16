@@ -12,6 +12,7 @@ from sklearn.impute import SimpleImputer
 
 from src.logger import logging
 from src.exception import CustomException
+from src.utils import save_object
 
 @dataclass
 class dataTansformationConfig:
@@ -90,7 +91,18 @@ class dataTransformation:
                 input_feature_test_arr, np.array(target_feature_test_df)
             ]
 
-            
+            logging.info("Saving Preprocessing Object.")
+
+            save_object = (
+                file_path = self.data_transformation_config.preprocessor_obj_file_path,
+                obj = preprocessing_obj
+            )
+
+            return(
+                train_arr,
+                test_arr,
+                self.data_transformation_config.preprocessor_obj_file_path,
+            )
 
         except Exception as e:
             raise CustomException(e,sys)
