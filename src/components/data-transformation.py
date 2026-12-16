@@ -21,8 +21,36 @@ class dataTransformation:
     def __init__(self):
         self.data_transformation_config = dataTansformationConfig()
 
+    def get_data_transformation(self):
+        try:
+            logging.info("INIT: Data Transformation")
+
+            num_col = ["reading_score","writing_score"]
+            cat_col = ["gender","race_ethnicity", "parental_level_of_education", "lunch", "test_preparation_course"]
+
+            num_pipeline = Pipeline(
+                steps=[
+                    ("imputer", SimpleImputer(strategy="median")),
+                    ("scaler", StandardScaler())
+                ]
+            )
+
+            cat_pipeline = Pipeline(
+                steps=[
+                    ("imputer", SimpleImputer(strategy="most_frequent")),
+                    ("One_hot_encoder", OneHotEncoder()),
+                    ("scaler", StandardScaler())
+                ]
+            )
+
+
+            
+
+        except Exception as e:
+            raise CustomException(e, sys)
+
 
 
 if __name__=="__main__":
     obj=dataTransformation()
-    # obj.get_data_transformation()
+    obj.get_data_transformation()
