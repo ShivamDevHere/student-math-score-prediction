@@ -44,7 +44,17 @@ class dataTransformation:
             )
 
 
+            preprocessor = ColumnTransformer(
+                [
+                    ("num_pipeline", num_pipeline, num_col),
+                    ("cat_pipeline", cat_pipeline, cat_col)
+                ]
+            )
+
+            logging.info("Numerical Column Feature Engineered & Standarization")
+            logging.info("Categorical Column Feature Engineered, Encoded & Standarization")
             
+            return preprocessor
 
         except Exception as e:
             raise CustomException(e, sys)
