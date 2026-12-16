@@ -17,3 +17,12 @@ from src.exception import CustomException
 class dataTansformationConfig:
     preprocessor_obj_file_path=os.path.join('artifacts', 'preprocessor.pkl')
 
+class dataTransformation:
+    def __init__(self):
+        self.data_transformation_config = dataTansformationConfig()
+
+
+
+if __name__=="__main__":
+    obj=dataTransformation()
+    # obj.get_data_transformation()
