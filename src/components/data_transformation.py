@@ -40,7 +40,7 @@ class dataTransformation:
                 steps=[
                     ("imputer", SimpleImputer(strategy="most_frequent")),
                     ("One_hot_encoder", OneHotEncoder()),
-                    ("scaler", StandardScaler())
+                    ("scaler", StandardScaler(with_mean=False))
                 ]
             )
 
@@ -71,11 +71,12 @@ class dataTransformation:
             preprocessing_obj = self.get_data_transformation()
 
             target_column_name = "math_score"
+            # numerical_columns_name = ["writing_score","reading_score"] 
 
-            input_feature_train_df = train_df.drop(columns=[target_column_name], axis=1)
+            input_feature_train_df = train_df.drop(columns=[target_column_name])
             target_feature_train_df = train_df[target_column_name]
 
-            input_feature_test_df = test_df.drop(columns=[target_column_name], axis=1)
+            input_feature_test_df = test_df.drop(columns=[target_column_name])
             target_feature_test_df = test_df[target_column_name]
 
             logging.info("Applying Preprocessing obj on Train & Test df")
@@ -93,7 +94,7 @@ class dataTransformation:
 
             logging.info("Saving Preprocessing Object.")
 
-            save_object = (
+            save_object(
                 file_path = self.data_transformation_config.preprocessor_obj_file_path,
                 obj = preprocessing_obj
             )

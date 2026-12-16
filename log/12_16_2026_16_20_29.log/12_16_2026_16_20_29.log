@@ -1,0 +1,9 @@
+[2026-12-16 16:20:36,951 ] 26 root - INFO - Entered the data ingestion method or components
+[2026-12-16 16:20:36,961 ] 30 root - INFO - Reading Dataset and Dataframe
+[2026-12-16 16:20:36,967 ] 36 root - INFO - Train Test Split
+[2026-12-16 16:20:37,090 ] 43 root - INFO - Data Ingestion Completed Successfully
+[2026-12-16 16:20:37,109 ] 68 root - INFO - Read Train & Test Dataset
+[2026-12-16 16:20:37,109 ] 69 root - INFO - Getting Preprocessing Object
+[2026-12-16 16:20:37,109 ] 27 root - INFO - INIT: Data Transformation
+[2026-12-16 16:20:37,109 ] 55 root - INFO - Numerical Column Feature Engineered & Standarization
+[2026-12-16 16:20:37,109 ] 56 root - INFO - Categorical Column Feature Engineered, Encoded & Standarization
