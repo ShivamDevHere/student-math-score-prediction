@@ -59,7 +59,12 @@ class dataTransformation:
         except Exception as e:
             raise CustomException(e, sys)
 
+    def initialize_data_transformation(self, train_path, test_path):
+        try:
+            pass
 
+        except Exception as e:
+            raise CustomException(e,sys)
 
 if __name__=="__main__":
     obj=dataTransformation()
