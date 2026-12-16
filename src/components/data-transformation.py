@@ -61,7 +61,11 @@ class dataTransformation:
 
     def initialize_data_transformation(self, train_path, test_path):
         try:
-            pass
+            train_df = pd.read_csv(train_path)
+            test_df = pd.read_csv(test_path)
+
+            logging.info("Read Train & Test Dataset")
+            
 
         except Exception as e:
             raise CustomException(e,sys)
