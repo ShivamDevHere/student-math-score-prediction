@@ -66,6 +66,10 @@ class modelTrainer:
 
             logging.info("Best Model Found For Training and Testing Dataset")
 
+            save_object(
+                file_path=self.model_trainer_config.trained_model_file_path,
+                obj=best_model
+            )
 
 
 
