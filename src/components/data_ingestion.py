@@ -60,4 +60,4 @@ if __name__=="__main__":
     train_array,test_array, _= data_transformation.initialize_data_transformation(train_data, test_data)
 
     modeltrainer = modelTrainer()
-    print(modeltrainer.initiate_model_trainer(train_array, test_array,))
+    print(modeltrainer.initiate_model_training(train_array, test_array,))
