@@ -24,3 +24,8 @@ from src.utils import save_object, evaluate_models
 class modelTrainerConfig:
     trained_model_file_path = os.path.join("artifacts", 'model.pkl')
 
+class modelTrainer:
+
+    def __init__(self):
+        self.model_trainer_config = modelTrainerConfig()
+
