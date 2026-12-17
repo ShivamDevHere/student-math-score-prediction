@@ -29,3 +29,19 @@ class modelTrainer:
     def __init__(self):
         self.model_trainer_config = modelTrainerConfig()
 
+    def initiate_model_training(self, train_array, test_array, preprocessor_path):
+        try:
+            logging.info("INIT: Spliting Training Test Input Data")
+
+            X_train,y_train, X_test, y_test = (
+                train_array[:,:-1],
+                train_array[:,-1],
+                test_array[:,:-1],
+                test_array[:,-1],
+            )
+
+
+
+
+        except Exception as e:
+            raise CustomException(e,sys)
