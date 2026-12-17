@@ -18,5 +18,9 @@ from sklearn.metrics import r2_score
 
 from src.logger import logging
 from src.exception import CustomException
+from src.utils import save_object, evaluate_models
 
+@dataclass
+class modelTrainerConfig:
+    trained_model_file_path = os.path.join("artifacts", 'model.pkl')
 
