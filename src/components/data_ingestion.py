@@ -6,6 +6,8 @@ from src.exception import CustomException
 # from src.components.data-transformation import DataTransformation
 from src.components.data_transformation import dataTransformation
 from src.components.data_transformation import dataTansformationConfig
+from src.components.model_trainer import modelTrainerConfig
+from src.components.model_trainer import modelTrainer
 
 
 import pandas as pd
@@ -55,4 +57,7 @@ if __name__=="__main__":
     train_data, test_data = obj.initiate_data_ingestion()
 
     data_transformation = dataTransformation()
-    data_transformation.initialize_data_transformation(train_data, test_data)
+    train_array,test_array, _= data_transformation.initialize_data_transformation(train_data, test_data)
+
+    modeltrainer = modelTrainer()
+    print(modeltrainer.initiate_model_trainer(train_array, test_array,))
