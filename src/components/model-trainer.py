@@ -40,6 +40,17 @@ class modelTrainer:
                 test_array[:,-1],
             )
 
+            models = {
+                "Linear Regression" : LinearRegression(),
+                "K-Neighbors"  : KNeighborsRegressor(),
+                "Decision Tree" : DecisionTreeRegressor(),
+                "XGB Regressor" : XGBRegressor(),
+                "Random Forest" : RandomForestRegressor(),
+                "Cat Boost" : CatBoostRegressor(verbose=False),
+                "Adaboost Regressor" : AdaBoostRegressor(),
+                "Gradient Boosting": GradientBoostingRegressor(),
+            }
+
 
 
 
