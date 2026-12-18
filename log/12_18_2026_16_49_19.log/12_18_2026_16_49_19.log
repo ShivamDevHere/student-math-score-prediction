@@ -1,0 +1,365 @@
+[2026-12-18 16:49:19,514 ] 97 werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.129.49:5000
+[2026-12-18 16:49:19,514 ] 97 werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[2026-12-18 16:49:19,783 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:19,788 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:19] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:22,009 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:22,011 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:22] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:22,873 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:22,874 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:22] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:23,846 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:23,847 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:23] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:28,554 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:28,557 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:28] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:29,716 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:29,717 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:29] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:36,948 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:36,950 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:36] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:39,807 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:39,808 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:39] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-12-18 16:49:46,939 ] 875 app - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\app.py", line 16, in index
+    return render_template('index.html')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\templates\index.html", line 3, in top-level template code
+    <a href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CODE 06112026\04-Active\student-math-score-prediction\.venv\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'index' instead?
+[2026-12-18 16:49:46,941 ] 97 werkzeug - INFO - 127.0.0.1 - - [18/Dec/2026 16:49:46] "[35m[1mGET / HTTP/1.1[0m" 500 -
