@@ -42,18 +42,18 @@ class modelTrainer:
 
             models = {
                 "Linear Regression" : LinearRegression(),
-                "K-Neighbors"  : KNeighborsRegressor(),
+                "K-Neighbours Regressor"  : KNeighborsRegressor(),
                 "Decision Tree" : DecisionTreeRegressor(),
-                "XGB Regressor" : XGBRegressor(),
+                "XGBRegressor" : XGBRegressor(),
                 "Random Forest" : RandomForestRegressor(),
-                "Cat Boost" : CatBoostRegressor(verbose=False),
-                "Adaboost Regressor" : AdaBoostRegressor(),
+                "CatBoosting Regressor" : CatBoostRegressor(verbose=False),
+                "AdaBoost Regressor" : AdaBoostRegressor(),
                 "Gradient Boosting": GradientBoostingRegressor(),
             }
 
             params={
                 "Decision Tree": {
-                    'criterion':['squared_error', 'friedman_mse', 'absolute_error', 'poisson'],
+                    'criterion': ['squared_error', 'absolute_error', 'poisson']
                     # 'splitter':['best','random'],
                     # 'max_features':['sqrt','log2'],
                 },
@@ -72,7 +72,7 @@ class modelTrainer:
                     'n_estimators': [8,16,32,64,128,256]
                 },
                 "Linear Regression":{},
-                "K-Neighbour Regressor":{
+                "K-Neighbours Regressor":{
                     'n_neighbors':[5,7,9,11],
                     # 'weights':['uniform','distance'],
                     # 'algorithm':['ball_tree','kd_tree','brute']
