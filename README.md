@@ -35,3 +35,13 @@
     ├── requirements.txt
     └── README.md
 ```
+
+
+
+## Deployment Part
+---
+
+1. AWS
+2. Elastic beanstalk: for environment and application
+3. codepipeline: Shivamdevhere/student-math-score-prediction
+4. 
